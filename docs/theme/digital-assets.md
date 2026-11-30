@@ -8,6 +8,8 @@ authors:
   - Carlos Tubbax
   - Avinash Patil
   - Mike Bennett
+grapharch:
+  hero_image: https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80
 ---
 <div class="theme-card-header theme-card-digital-assets" style="margin: 0 0 2rem 0;" markdown="span">
   :material-database:{ .lg style="font-size: 3rem; margin: 0;" }

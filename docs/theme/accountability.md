@@ -9,6 +9,8 @@ authors:
   - Avinash Patil
   - Mike Bennett
   - OpenAI
+grapharch:
+  hero_image: https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80
 ---
 <div class="theme-card-header theme-card-accountability" style="margin: 0 0 2rem 0;" markdown="span">
   :material-shield-check:{ .lg style="font-size: 3rem; margin: 0;" }
