@@ -10,15 +10,15 @@ authors:
   - Mike Bennett
   - OpenAI
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80
+icon: material/shield-check
 ---
-<div class="theme-card-header theme-card-accountability" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-shield-check:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Accountability**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Responsibility & Trust</span>
-  </div>
-</div>
+# Accountability
+
+Responsibility & Trust
+
+## Overview
 
 EKG contributes to the management of automated policies for Accountability.
 

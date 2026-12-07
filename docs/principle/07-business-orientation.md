@@ -24,7 +24,7 @@ At an implementation level a use case may be associated with "user stories" or
 The vision is that a fully fleshed out and implemented use case can be deployed 
 as a reusable component.
 
-### Rationale
+## Rationale
 
 Use cases anchor the EKG to real business needs, and allow it to 
 evolve incrementally while delivering business value. 
@@ -33,7 +33,7 @@ without a focus or rationale for what to include or exclude.
 The use cases provide the basis for associating users with EKG functionality 
 and provide the context for information selection.
 
-### Implications
+## Implications
 
 The use cases themselves need to be developed and managed as part of [the 
 EKG development method](https://method.ekgf.org), 

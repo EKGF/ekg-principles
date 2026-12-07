@@ -13,10 +13,10 @@ _conformity_, _integrity_.
 EKG technology allows greater power and flexibility for expressing quality rules and metrics, 
 but existing data quality tooling could also be used.
 
-### Rationale
+## Rationale
 
 This information is needed to allow the right information to be used for each [use case](https://method.ekgf.org/concept/use-case/).
 
-### Implication
+## Implication
 
 The information needs to be maintained and made available on an ongoing basis.

@@ -9,15 +9,15 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80
+icon: material/security
 ---
-<div class="theme-card-header theme-card-manage-risk-compliance" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-security:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Manage Risk & Compliance**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Security & Governance</span>
-  </div>
-</div>
+# Manage Risk & Compliance
+
+Security & Governance
+
+## Overview
 
 EKG contribution to Manage Risk & Compliance.
 
