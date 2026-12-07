@@ -1,29 +1,5 @@
 version: 2
 updates:
-  # Maintain dependencies for Python (pip/uv)
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: cron
-      cronjob: "47 13 * * *"
-      timezone: Etc/UTC
-    open-pull-requests-limit: 10
-    groups:
-      # Group all non-breaking updates together
-      dependencies:
-        patterns:
-          - "*"
-        update-types:
-          - "minor"
-          - "patch"
-    commit-message:
-      prefix: "build(deps)"
-      include: "scope"
-    labels:
-      - "dependencies"
-      - "python"
-      - "automated"
-
   # Maintain GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"

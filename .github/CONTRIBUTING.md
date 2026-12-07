@@ -7,7 +7,7 @@ Graph Forum (EKGF) projects!
 
 ### Prerequisites
 
-- Python 3.14.2+ with [uv](https://github.com/astral-sh/uv)
+- GraphArch and PlantUML (see the [build instructions](../README.md))
 - Node.js (for dev tools)
 - Git
 
@@ -17,9 +17,6 @@ Graph Forum (EKGF) projects!
 # Clone the repository
 git clone <repo-url>
 cd <repo-name>
-
-# Install Python dependencies
-uv sync
 
 # Install Node.js dev tools (commitlint, husky, markdownlint)
 npm install
@@ -94,7 +91,7 @@ Scope is **required** and should describe the area of change:
 feat(search): add fuzzy matching support
 fix(auth): resolve token refresh issue
 docs(api): update endpoint documentation
-build(deps): update mkdocs-material to 9.7.0
+build(deps): update markdownlint
 
 # Bad
 feat: Add new feature          # Missing scope, capitalized
@@ -123,16 +120,12 @@ EOF
 
 ### Markdown
 
+- Use American English
+
 - Maximum line length: 70 characters
 - Use `-` for unordered lists (not `*` or `+`)
 - Use sentence case for headers (not Title Case)
 - Add blank lines before and after headers and lists
-
-### Python
-
-- Format with `ruff format`
-- Lint with `ruff check`
-- Type hints encouraged
 
 ## Pull Requests
 
@@ -148,7 +141,6 @@ This project uses Husky to run checks on commit:
 
 - **commitlint**: Validates commit message format
 - **markdownlint**: Checks Markdown formatting (if configured)
-- **ruff**: Lints Python code (if configured)
 
 Do not bypass hooks with `--no-verify`.
 

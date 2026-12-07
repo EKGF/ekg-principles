@@ -9,15 +9,15 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80
+icon: material/lock-open
 ---
-<div class="theme-card-header theme-card-openness" style="margin: 0 0 2rem 0; border-radius: 0.5rem;" markdown="span">
-  :material-lock-open:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Openness**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Connect & Access</span>
-  </div>
-</div>
+# Openness
+
+Connect & Access
+
+## Overview
 
 EKG contribution to Openness.
 

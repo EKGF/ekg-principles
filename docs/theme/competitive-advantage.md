@@ -9,15 +9,15 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80
+icon: material/trending-up
 ---
-<div class="theme-card-header theme-card-competitive-advantage" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-trending-up:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Competitive Advantage**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Innovation & Leadership</span>
-  </div>
-</div>
+# Competitive Advantage
+
+Innovation & Leadership
+
+## Overview
 
 EKG contribution to Competitive Advantage.
 

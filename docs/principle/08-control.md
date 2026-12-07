@@ -12,13 +12,13 @@ The EKG can use enterprise and organization knowledge to express
 access not only in terms of access control lists, but in terms of 
 business rules, policies, logic and information content. 
 
-### Rationale
+## Rationale
 
 Use of the EKG itself to control and enforce access allows 
 more power and conciseness of policy expression and execution 
 while linking to existing enterprise directories.
 
-### Implications
+## Implications
 
 Appropriate enterprise directories should be integrated in the EKG.
 It can take some thought to design what the policies should be at 

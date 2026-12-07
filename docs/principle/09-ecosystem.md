@@ -16,12 +16,12 @@ An EKG needs to be managed and evolved as a fairly complex system of systems.
 To provide the flexibility and agility needed, its management needs to be automated, 
 and linked to development processes, through the discipline of _data operations_.
 
-### Rationale
+## Rationale
 
 As an ecosystem, an EKG can non-disruptively evolve over time in technology, 
 scalability and information and business needs addressed.
 
-### Implications
+## Implications
 
 The management of the EKG needs to be planned for and resourced.
 It's important to coordinate with the owners of existing systems being used 

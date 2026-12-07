@@ -9,15 +9,15 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80
+icon: material/chart-line
 ---
-<div class="theme-card-header theme-card-manage-profitability" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-chart-line:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Manage Profitability**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Value & Growth</span>
-  </div>
-</div>
+# Manage Profitability
+
+Value & Growth
+
+## Overview
 
 EKG contribution to Manage Profitability.
 

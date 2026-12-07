@@ -1,0 +1,32 @@
+@prefix ga: <https://ekgf.org/ontology/grapharch#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+<urn:principles> a ga:Project; ga:repository <https://github.com/EKGF/ekg-principles>; dct:title "EKG Principles"; ga:contentSource "docs"; ga:includeRoot "."; ga:excludeSourcePath "CNAME"; ga:collector <urn:principles:nav>; ga:target <urn:principles:site> .
+<urn:principles:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector; ga:source "docs"; ga:navigationProfile <urn:principles:profile> .
+<urn:principles:site> a ga:Target; ga:scope <urn:principles:scope>; ga:profile <urn:principles:profile>; ga:renderer ga:WebsiteRenderer; ga:destination "principles" .
+<urn:principles:scope> a ga:Scope .
+<urn:principles:profile> a ga:Profile; ga:theme ga:EkgfTheme ; ga:siteFooter <https://ekgf.org/ontology/grapharch/theme/ekgf#documentation-footer> ; ga:searchHighlight true; ga:sidebarFollowsTab true; ga:layout "documentation" .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:principles> ga:collector <urn:principles:abbreviations> .
+<urn:principles:abbreviations> a ga:CollectorUse ; ga:collectorType ga:AbbreviationFileCollector; ga:source "abbreviations.md" .
+
+<urn:principles:profile> ga:umbrella <https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> ga:umbrellaMember <https://ekgf.org/ontology/grapharch/theme/ekgf#member-method>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-method> a ga:UmbrellaMember ; dct:title "Method" ; ga:order 5 ;
+    dct:description "The Use Case Tree Method for designing and delivering enterprise knowledge graphs" ;
+    ga:url "https://method.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-method> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog> a ga:UmbrellaMember ; dct:title "Catalog" ; ga:order 6 ;
+    dct:description "A catalog of enterprise knowledge graph use cases" ;
+    ga:url "https://catalog.ekgf.org/use-case/client-360/" ; ga:repository <https://github.com/EKGF/ekg-catalog> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity> a ga:UmbrellaMember ; dct:title "Maturity Model" ; ga:order 7 ;
+    dct:description "Assess and advance enterprise knowledge graph maturity" ;
+    ga:url "https://maturity.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-maturity> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> a ga:UmbrellaMember ; dct:title "Principles" ; ga:order 8 ;
+    dct:description "The principles behind enterprise knowledge graphs" ;
+    ga:url "https://principles.ekgf.org/principle/#10-principles" ; ga:repository <https://github.com/EKGF/ekg-principles> .
+
+<urn:principles:profile> ga:remoteImageSource <urn:principles:theme-photos> ;
+    ga:remoteImageDelivery "vendor" .
+<urn:principles:theme-photos> a ga:RemoteImageSource ;
+    ga:hostPattern "images.unsplash.com" ;
+    ga:pathPrefix "/photo-" .

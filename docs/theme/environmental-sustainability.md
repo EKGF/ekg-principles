@@ -9,15 +9,15 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80
+icon: material/earth
 ---
-<div class="theme-card-header theme-card-environmental-sustainability" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-earth:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Environmental Sustainability**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Planet & Future</span>
-  </div>
-</div>
+# Environmental Sustainability
+
+Planet & Future
+
+## Overview
 
 EKG contribution to Environmental Sustainability.
 

@@ -14,8 +14,8 @@ that we call a _self-describing dataset (SDD)_.[^capability-datasets]
 Depending on maturity and architecture these SDDs are also known as _data products_ or
 _data services_.
 
-The general idea is that _everything that <ins>can</ins> be said about a given dataset
-<ins>should</ins> be described---as close as possible and ideally in---that dataset itself._
+The general idea is that _everything that **can** be said about a given dataset
+**should** be described---as close as possible and ideally in---that dataset itself._
 
 Many topic areas can require such description, most of which would be described as "policies"
 in the form of models that are enforceable by EKG Platform Services at run-time.

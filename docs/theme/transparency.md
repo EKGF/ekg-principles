@@ -10,16 +10,16 @@ authors:
   - Mike Bennett
   - OpenAI
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=80
+icon: material/eye
 ---
 
-<div class="theme-card-header theme-card-transparency" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-eye:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Transparency**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Scalable Traceability</span>
-  </div>
-</div>
+# Transparency
+
+Scalable Traceability
+
+## Overview
 
 EKG contribution to Transparency.
 

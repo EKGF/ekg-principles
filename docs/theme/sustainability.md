@@ -9,16 +9,16 @@ authors:
   - Avinash Patil
   - Mike Bennett
 grapharch:
+  hero: introduction
   hero_image: https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80
+icon: material/leaf
 ---
 
-<div class="theme-card-header theme-card-sustainability" style="margin: 0 0 2rem 0;" markdown="span">
-  :material-leaf:{ .lg style="font-size: 3rem; margin: 0;" }
-  <div class="theme-card-title" markdown="span">
-    **Sustainability**{ style="font-size: 2rem; margin: 0; color: white;" }
-    <span class="theme-card-subtitle">Economies of Scale</span>
-  </div>
-</div>
+# Sustainability
+
+Economies of Scale
+
+## Overview
 
 EKG contribution to Sustainability.
 
