@@ -1,6 +1,9 @@
 ---
 title: Manifesto
-description: Ten principles for developing enterprise knowledge graphs, with business themes and guidance for applying FAIR.
+description: >-
+  Connect data across teams, reuse knowledge, and make decisions with
+  more context. Explore the EKG Manifesto, ten principles, and FAIR
+  guidance.
 permalink: /
 hide:
   - navigation
@@ -8,16 +11,52 @@ hide:
 grapharch:
   hero: landing
   feature_sections:
+    - what-the-manifesto-means-for-business
     - apply-the-principles
 ---
 
 # EKG Principles
 
-Build enterprise knowledge graphs that connect data across boundaries,
-preserve shared meaning, and make knowledge reusable.
+Connect data across teams and partners, reuse what your organization
+already knows, and make decisions with more context.
 
 [Read the ten principles](../principle/index.md)
-[Read the manifesto](#the-manifesto)
+[Read the manifesto](#what-the-manifesto-means-for-business)
+
+## What the manifesto means for business
+
+### Make decisions with more context
+
+Bring together what your people know and what your data records.
+Make assumptions, evidence, and differing viewpoints visible so
+teams can explain decisions and reuse what they learn.
+
+[Values & Ideals](values-and-ideals.md)
+
+### Connect data across silos
+
+Link information where it already lives. Give authorized teams
+access to data, its meaning, and the rules for using it across
+systems and organizational boundaries.
+
+[All Data Connected](all-data-connected.md)
+
+### Make data easier to share and reuse
+
+Use shared standards to describe data, its meaning, and its usage
+policies. Help suppliers publish data that consumers across teams
+and partner organizations can discover, understand, and reuse.
+
+[Standards](standards.md)
+[Data Markets](data-markets.md)
+
+### Keep different views in context
+
+Use shared identifiers to link records about the same customer,
+product, or asset. Keep each source’s context visible so teams can
+judge which record is relevant to a given decision.
+
+[Open World](open-world.md)
 
 ## Apply the principles
 
@@ -34,11 +73,3 @@ See how the principles relate to making data findable, accessible,
 interoperable, and reusable.
 
 [See the FAIR mapping](../fair/index.md)
-
-## The Manifesto
-
-- [Values & Ideals](values-and-ideals.md)
-- [All Data Connected](all-data-connected.md)
-- [Standards](standards.md)
-- [Data Markets](data-markets.md)
-- [Open World](open-world.md)
