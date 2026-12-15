@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Pin the PDF title and navigation fixes until they ship in a release.
-  GRAPHARCH_REVISION: 587def68048e64af9701729e188519269cbe1df7
+  # GraphArch v0.2.67.
+  GRAPHARCH_REVISION: 8bb17da4e23e33ff8a8c7b91d3e78f5fbf070014
 
 jobs:
   build:
@@ -56,13 +56,31 @@ jobs:
         working-directory: principles
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+        run: |
+          policy="$RUNNER_TEMP/grapharch-repository-profiles.toml"
+          if ! cat > "$policy" <<'TOML'
+          [profiles."EKGF/public"]
+          owner = "EKGF"
+          fork = false
+
+          [profiles."EKGF/public".settings]
+          has_issues = true
+          TOML
+          then
+            exit 1
+          fi
+          GRAPHARCH_REPOSITORY_PROFILES="$policy" \
+            make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
 
       - name: Verify the site layout and package the custom domain
         working-directory: principles
         run: |
           site=output/grapharch/principles
           test -f "$site/index.html" &&
+          domain=$(tr -d '\r\n' < CNAME) &&
+          grep -Fq "rel=\"canonical\" href=\"https://$domain/\"" "$site/index.html" &&
+          grep -Fq "<loc>https://$domain/</loc>" "$site/sitemap.xml" &&
+          grep -Fxq "Sitemap: https://$domain/sitemap.xml" "$site/robots.txt" &&
           test -f "$site/manifesto/values-and-ideals/index.html" &&
           test -f "$site/principle/index.html" &&
           test -f "$site/repository/index.html" &&

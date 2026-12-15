@@ -108,7 +108,7 @@ Dataset-specific service level agreements or policies to create such agreements.
 ### Usage Metric Collection Policies
 
 How is the data used and how are usage metrics collected and is that mandatory or optional,
-depending on the [Usage Agreement Policy](#usage-agreement-policies-service-level-agreements).
+depending on the [Usage Agreement Policy](#usage-agreement-policies--service-level-agreements).
 
 ### Revenue
 
@@ -169,7 +169,7 @@ data in all its various manifestations across the enterprise and enforce policie
 
 ### Logging Policies
 
-E.g. which data may or may not appear in logs or only in [obfuscated](#obfuscation-masking-policies) form.
+E.g. which data may or may not appear in logs or only in [obfuscated](#obfuscation--masking-policies) form.
 
 ### Obfuscation / Masking Policies
 
@@ -205,7 +205,7 @@ realistic test-data in the first place.
 - Even for public datasets, especially if they are very large, it may be useful to have
   a policy (model) for the creation of a subset of the data that can realistically be used
   for testing purposes that contains all the relevant edge cases.
-- For confidential data, [masking policies or obfuscation policies](#obfuscation-masking-policies)
+- For confidential data, [masking policies or obfuscation policies](#obfuscation--masking-policies)
   may come into play.
 - Goal is to have smart EKG Platform Services that generate test data on demand for 
   DEV/TEST/UAT environments. 
@@ -238,7 +238,7 @@ Used to:
 - inform SPARQL query developers about their options to cache the results of any given SPARQL statement (since SPARQL is 
   an HTTP protocol its quite natural to leverage the standard HTTP caching facilities)
 - enable smart caching services to automatically flush stale entries from their caches intelligently
-- ensure that [data retention policies](#data-retention-archiving-policies) are also enforced by making 
+- ensure that [data retention policies](#data-retention--archiving-policies) are also enforced by making
   sure that certain datapoints do not stick around in long-term caches and content delivery networks etc.
 
 ### Encryption Policies
