@@ -1,8 +1,8 @@
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix dct: <http://purl.org/dc/terms/> .
-<urn:principles> a ga:Project; ga:repository <https://github.com/EKGF/ekg-principles>; dct:title "EKG Principles"; ga:contentSource "docs"; ga:includeRoot "."; ga:excludeSourcePath "CNAME"; ga:collector <urn:principles:nav>; ga:target <urn:principles:site> .
+<urn:principles> a ga:Project; ga:repository <https://github.com/EKGF/principles>; dct:title "EKG Principles"; ga:contentSource "docs"; ga:includeRoot "."; ga:collector <urn:principles:nav>; ga:target <urn:principles:site> .
 <urn:principles:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector; ga:source "docs"; ga:navigationProfile <urn:principles:profile> .
-<urn:principles:site> a ga:Target; ga:scope <urn:principles:scope>; ga:profile <urn:principles:profile>; ga:renderer ga:WebsiteRenderer; ga:thisVersion <https://principles.ekgf.org/>; ga:destination "principles" .
+<urn:principles:site> a ga:Target; ga:scope <urn:principles:scope>; ga:profile <urn:principles:profile>; ga:renderer ga:WebsiteRenderer; ga:thisVersion <https://ekgf.org/principles/>; ga:destination "principles" .
 <urn:principles:scope> a ga:Scope .
 <urn:principles:profile> a ga:Profile; ga:theme ga:EkgfTheme ; ga:siteFooter <https://ekgf.org/ontology/grapharch/theme/ekgf#documentation-footer> ; ga:searchHighlight true; ga:sidebarFollowsTab true; ga:layout "documentation" .
 

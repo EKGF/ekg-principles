@@ -15,7 +15,7 @@ but existing data quality tooling could also be used.
 
 ## Rationale
 
-This information is needed to allow the right information to be used for each [use case](https://method.ekgf.org/concept/use-case/).
+This information is needed to allow the right information to be used for each [use case](https://ekgf.org/method/concept/use-case/).
 
 ## Implication
 

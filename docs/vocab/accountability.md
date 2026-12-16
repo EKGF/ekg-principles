@@ -47,10 +47,10 @@ discussion of accountability and automated policy management in the
 EKG context.
 
 [^powerdms]: [Why Is Accountability Important in the Workplace?](https://www.powerdms.com/policy-learning-center/why-is-accountability-important-in-the-workplace)
-[^uctm-outcome]: [Outcome](https://method.ekgf.org/concept/outcome/)
-[^uctm-use-case]: [Use Case](https://method.ekgf.org/concept/use-case/)
-[^uctm-persona]: [Persona](https://method.ekgf.org/concept/persona/)
-[^uctm-story]: [Story](https://method.ekgf.org/concept/story/)
-[^uctm-workflow]: [Workflow](https://method.ekgf.org/concept/workflow/)
+[^uctm-outcome]: [Outcome](https://ekgf.org/method/concept/outcome/)
+[^uctm-use-case]: [Use Case](https://ekgf.org/method/concept/use-case/)
+[^uctm-persona]: [Persona](https://ekgf.org/method/concept/persona/)
+[^uctm-story]: [Story](https://ekgf.org/method/concept/story/)
+[^uctm-workflow]: [Workflow](https://ekgf.org/method/concept/workflow/)
 
 <!--term-end-->
