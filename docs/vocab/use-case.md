@@ -8,5 +8,5 @@ authors:
 <!--term-start-->
 # Use Case
 
-See [Use Case](https://method.ekgf.org/concept/use-case/)
+See [Use Case](https://ekgf.org/method/concept/use-case/)
 <!--term-end-->

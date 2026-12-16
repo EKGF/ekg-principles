@@ -1,6 +1,6 @@
 # EKG Principles
 
-The [EKG Principles](https://principles.ekgf.org/) site contains the EKG
+The [EKG Principles](https://ekgf.org/principles/) site contains the EKG
 Manifesto, the ten EKG principles, and the purposeful business themes.
 
 Install [GraphArch](https://github.com/EKGF/grapharch) and PlantUML, then run

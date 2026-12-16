@@ -60,7 +60,7 @@ Personas, their privileges and jurisdiction-specific entitlement policies.
 
 Maturity Levels:
 
-- [Business Rules - Level 2](https://maturity.ekgf.org/pillar/data/capability-area/data-quality/capability/business-rules/?h=provenance#maturity-level-2)
+- [Business Rules - Level 2](https://ekgf.org/maturity/pillar/data/capability-area/data-quality/capability/business-rules/?h=provenance#maturity-level-2)
 
 ### Lineage
 
@@ -174,8 +174,8 @@ E.g. which data may or may not appear in logs or only in [obfuscated](#obfuscati
 ### Obfuscation / Masking Policies
 
 Depending on [entitlement policies](#entitlement-policies), which datapoints are so critical that they
-can only be seen in obfuscated or masked form by certain [personas](https://method.ekgf.org/concept/persona/)
-in certain [use-cases](https://method.ekgf.org/concept/use-case/)?
+can only be seen in obfuscated or masked form by certain [personas](https://ekgf.org/method/concept/persona/)
+in certain [use-cases](https://ekgf.org/method/concept/use-case/)?
 
 How does the actual obfuscation or masking take place, what are the technical mechanisms used for which
 particular datapoints? (encryption, hashing, which fields are randomized etc).
@@ -199,7 +199,7 @@ TODO: Add a side-box about "computations over encrypted data" (see also [Encrypt
 Policies to create test-datasets derived from the production version of the given SDD.
 
 This is not about the tests themselves, which are usually done in the context of 
-a [use case](https://method.ekgf.org/concept/use-case/), but more about how to create
+a [use case](https://ekgf.org/method/concept/use-case/), but more about how to create
 realistic test-data in the first place.
 
 - Even for public datasets, especially if they are very large, it may be useful to have
@@ -263,4 +263,4 @@ E.g. which datapoints can only be retrieved in encrypted form or could be used i
      use cases.
 
 
-[^capability-datasets]: See also the [Capability Datasets](https://maturity.ekgf.org/pillar/data/capability-area/data-architecture/capability/datasets/) in the Maturity Model for the EKG
+[^capability-datasets]: See also the [Capability Datasets](https://ekgf.org/maturity/pillar/data/capability-area/data-architecture/capability/datasets/) in the Maturity Model for the EKG

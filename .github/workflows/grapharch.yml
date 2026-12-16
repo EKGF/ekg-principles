@@ -13,10 +13,6 @@ concurrency:
   group: principles-pages-${{ github.ref }}
   cancel-in-progress: true
 
-env:
-  # GraphArch v0.2.67.
-  GRAPHARCH_REVISION: 8bb17da4e23e33ff8a8c7b91d3e78f5fbf070014
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,28 +25,14 @@ jobs:
           path: principles
           persist-credentials: false
 
-      - name: Check out the pinned GraphArch generator
-        uses: actions/checkout@v7
+      - name: Install the latest verified GraphArch release
+        id: grapharch
+        uses: EKGF/grapharch/.github/actions/grapharch@latest
         with:
-          repository: EKGF/grapharch
-          ref: ${{ env.GRAPHARCH_REVISION }}
-          path: grapharch-tool
-          persist-credentials: false
+          mode: install
 
-      - name: Set up Rust
-        uses: actions-rust-lang/setup-rust-toolchain@v2
-        with:
-          rust-src-dir: grapharch-tool
-
-      - name: Install native compiler dependencies
-        run: sudo apt-get update && sudo apt-get install -y clang libclang-dev pkg-config libssl-dev poppler-utils
-
-      - name: Set up PlantUML
-        uses: ./grapharch-tool/.github/actions/setup-plantuml
-
-      - name: Build GraphArch
-        working-directory: grapharch-tool
-        run: cargo build --locked --release --bin grapharch
+      - name: Install PDF inspection tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: Generate the Principles site and PDF
         working-directory: principles
@@ -70,25 +52,23 @@ jobs:
             exit 1
           fi
           GRAPHARCH_REPOSITORY_PROFILES="$policy" \
-            make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+            make docs-build GRAPHARCH="${{ steps.grapharch.outputs.binary-path }}"
 
-      - name: Verify the site layout and package the custom domain
+      - name: Verify the site layout for ekgf.org/principles/
         working-directory: principles
         run: |
           site=output/grapharch/principles
           test -f "$site/index.html" &&
-          domain=$(tr -d '\r\n' < CNAME) &&
-          grep -Fq "rel=\"canonical\" href=\"https://$domain/\"" "$site/index.html" &&
-          grep -Fq "<loc>https://$domain/</loc>" "$site/sitemap.xml" &&
-          grep -Fxq "Sitemap: https://$domain/sitemap.xml" "$site/robots.txt" &&
+          grep -Fq "rel=\"canonical\" href=\"https://ekgf.org/principles/\"" "$site/index.html" &&
+          grep -Fq "<loc>https://ekgf.org/principles/</loc>" "$site/sitemap.xml" &&
+          grep -Fxq "Sitemap: https://ekgf.org/principles/sitemap.xml" "$site/robots.txt" &&
           test -f "$site/manifesto/values-and-ideals/index.html" &&
           test -f "$site/principle/index.html" &&
           test -f "$site/repository/index.html" &&
           test ! -e "$site/code" &&
-          pdf=$(find "$site" -maxdepth 1 -name 'ekgf-ekg-principles*.pdf') &&
+          pdf=$(find "$site" -maxdepth 1 -name '*principles*.pdf') &&
           pdftotext -f 1 -l 1 "$pdf" cover.txt &&
-          grep -Fx 'EKG Principles' cover.txt &&
-          cp CNAME "$site/CNAME"
+          grep -Fx 'EKG Principles' cover.txt
 
       - name: Retain the site for review and deployment
         uses: actions/upload-pages-artifact@v5
